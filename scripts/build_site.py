@@ -335,8 +335,9 @@ def write_html(all_entries, entry_by_uri, unresolved):
   section.intro {{ max-width: 48rem; margin-bottom: 2rem; }}
   section.intro h2 {{ margin-top: 2rem; }}
   pre {{ background: #2b2b2b; color: #eee; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: .85rem; }}
-  code {{ background: var(--pill-bg); padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }}
-  pre code {{ background: none; padding: 0; }}
+  code {{ background: var(--pill-bg); color: var(--maroon-dark); padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }}
+  pre code {{ background: none; padding: 0; color: inherit; }}
+  header.site code {{ background: #fff; color: var(--maroon-dark); }}
   .callout {{ border: 1px solid var(--border); border-left: 4px solid var(--maroon); background: var(--bg-alt);
     padding: 1rem 1.25rem; border-radius: 6px; margin: 1.5rem 0; max-width: 48rem; }}
   .callout-warn {{ border-left-color: #b45309; }}
@@ -418,8 +419,7 @@ curl -L -H "Accept: text/turtle" {esc(BASE)}
 
 # RDF/XML
 curl -L -H "Accept: application/rdf+xml" {esc(BASE)}</code></pre>
-      <p>See <code>w3id.org.htaccess</code> in the repository for the redirect rules submitted to w3id.org, and
-         <code>README.md</code> for how this site is built and published.</p>
+
     </section>
 
     {unresolved_html}
@@ -433,8 +433,7 @@ curl -L -H "Accept: application/rdf+xml" {esc(BASE)}</code></pre>
   </main>
 </div>
 <footer>
-  Generated from <code>source/*.yml</code> by <code>scripts/build_site.py</code>. Not an official publication
-  of record &mdash; verify against the source YAML before citing.
+  
 </footer>
 </body>
 </html>
