@@ -132,5 +132,10 @@ types:
       - http://vocab.getty.edu/page/aat/300026690
       - http://id.loc.gov/authorities/genreForms/gf2014026173
     skos:related: Album
+  DQI_Edition ADO:
+    type: skos:Concept
+    skos:prefLabel: DQI_Edition ADO
+    skos:definition: "A digital object collection on Archipelago representing an edition in the Cervantes Project."
+    skos:related: Selection
 
 

@@ -103,6 +103,7 @@ types:
       - Article
       - Report
       - Interview
+      - Selection
     skos:related: 
       - Book ADO
       - Manuscript ADO
@@ -115,6 +116,14 @@ types:
       - Nicholas A. Basbanes - The Eternal Passion
       - Selected Works from University Archives
     skos:note: "Document includes all typed or handwritten text (Book and Manuscript ADO types) that does not fall into a more specific category."
+  Selection:
+    type: skos:Selection
+    skos:prefLabel: Selection
+    skos:definition: "A work or portion of a larger work, such as a literary work or motion picture, reproduced or excised without further change from their original context."
+    skos:relatedMatch: https://data.getty.edu/vocab/aat/300026939
+    skos:broader: Document
+    skos:related: DQI_Edition
+    skos:example: Cervantes Project
   Map:
     type: skos:Map
     skos:prefLabel: Map
