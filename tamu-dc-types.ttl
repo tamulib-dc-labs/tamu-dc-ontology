@@ -150,6 +150,14 @@ tamudc:CreativeWorkSeriesADO a skos:Concept ;
     skos:related tamudc:Compilation ;
     skos:topConceptOf tamudc: .
 
+tamudc:DQI_EditionADO a skos:Concept ;
+    dcterms:source "ADO Types"@en ;
+    skos:definition "A digital object collection on Archipelago representing an edition in the Cervantes Project."@en ;
+    skos:inScheme tamudc: ;
+    skos:prefLabel "DQI_Edition ADO"@en ;
+    skos:related tamudc:Selection ;
+    skos:topConceptOf tamudc: .
+
 tamudc:DecoratedPaper a skos:Concept ;
     dcterms:source "Browse/Search Types"@en ;
     skos:broader tamudc:VisualWork ;
@@ -220,6 +228,16 @@ tamudc:Report a skos:Concept ;
     skos:inScheme tamudc: ;
     skos:prefLabel "Report"@en ;
     skos:related tamudc:BookADO .
+
+tamudc:Selection a skos:Concept ;
+    dcterms:source "Browse/Search Types"@en ;
+    skos:broader tamudc:Document ;
+    skos:definition "A work or portion of a larger work, such as a literary work or motion picture, reproduced or excised without further change from their original context."@en ;
+    skos:example "Cervantes Project" ;
+    skos:inScheme tamudc: ;
+    skos:prefLabel "Selection"@en ;
+    skos:related tamudc:DQI_EditionADO ;
+    skos:relatedMatch <https://data.getty.edu/vocab/aat/300026939> .
 
 tamudc:WebArchive a skos:Concept ;
     dcterms:source "Browse/Search Types"@en ;
@@ -477,7 +495,8 @@ tamudc:Document a skos:Concept ;
         tamudc:Correspondence,
         tamudc:Interview,
         tamudc:Issue,
-        tamudc:Report ;
+        tamudc:Report,
+        tamudc:Selection ;
     skos:prefLabel "Document"@en ;
     skos:related tamudc:BookADO,
         tamudc:ManuscriptADO ;
@@ -499,6 +518,7 @@ tamudc: a skos:ConceptScheme ;
         tamudc:Compilation,
         tamudc:Container,
         tamudc:CreativeWorkSeriesADO,
+        tamudc:DQI_EditionADO,
         tamudc:Document,
         tamudc:ImageADO,
         tamudc:JournalADO,

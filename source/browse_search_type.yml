@@ -122,7 +122,7 @@ types:
     skos:definition: "A work or portion of a larger work, such as a literary work or motion picture, reproduced or excised without further change from their original context."
     skos:relatedMatch: https://data.getty.edu/vocab/aat/300026939
     skos:broader: Document
-    skos:related: DQI_Edition
+    skos:related: DQI_Edition ADO
     skos:example: Cervantes Project
   Map:
     type: skos:Map
